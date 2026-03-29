@@ -5,17 +5,11 @@
     box-sizing: border-box;
 }
 
-/*Background image in body styling */
-.grade-body {
-    background-image: url("../images/background-image.jpg");
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    background-size: cover;
-    height: 650px; 
-    justify-items: center;
-    align-content: center;
+/* Background color in body styling */
+body {
+    background-color: blanchedalmond;
 }
-
+    
 /* Button hover effect styling */
 .btn-light:hover {
     background-color: black;
